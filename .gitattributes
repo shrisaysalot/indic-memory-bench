@@ -1,0 +1,3 @@
+# Preserve the exact bytes fingerprinted in the original benchmark runs.
+dataset/scenarios.json -text
+scripts/multilingual_preprocessing.py text eol=lf

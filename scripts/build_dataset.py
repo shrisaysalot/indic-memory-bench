@@ -200,7 +200,11 @@ def main():
     validate(scenarios)
     destination = ROOT / "dataset" / "scenarios.json"
     destination.parent.mkdir(parents=True, exist_ok=True)
-    destination.write_text(json.dumps({"version": 1, "languages": list(LANGUAGES), "scenarios": scenarios}, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    destination.write_text(
+        json.dumps({"version": 1, "languages": list(LANGUAGES), "scenarios": scenarios}, indent=2, ensure_ascii=False) + "\n",
+        encoding="utf-8",
+        newline="\r\n",
+    )
     print(f"Wrote {len(scenarios)} scenarios, 360 memory records across the three corpora, and 540 paired queries.")
 
 
