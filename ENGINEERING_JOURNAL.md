@@ -223,3 +223,23 @@ against the pinned SDK.
 Reproduction commands are in the README. The actual paired changes and ranks
 are available in `runs/preprocessing-001/comparison.json`,
 `metrics.json` and `results.jsonl`. The SDK source is still unmodified.
+
+### 4. Publication and upstream contribution
+
+The public repository includes the authored synthetic dataset, source scripts,
+dependency snapshot, run manifests, complete per-query results, grouped
+metrics, diagnostics, and this journal. The generated databases, environment,
+model cache and raw logs are excluded. Before publication, we noticed Git's
+newline conversion would alter the byte-level fingerprints used in the run
+manifests. We preserved the original dataset bytes, fixed the dataset
+generator's newline convention, and verified both the committed dataset and
+preprocessor against their recorded SHA-256 hashes.
+
+The existing [upstream issue #4884](https://github.com/mem0ai/mem0/issues/4884)
+remains open and unaccepted as of this check. A related active
+[PR #6317](https://github.com/mem0ai/mem0/pull/6317) addresses Han and mixed-script
+tokenization, while our measured examples focus on Hindi. We prepared a concise
+reproduction and the paired evidence for discussion with the maintainers.
+Mem0's contribution process requires an accepted linked issue and a signed
+CLA for a code PR. The experiment is available for review in the standalone
+benchmark repository.
