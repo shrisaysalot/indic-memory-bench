@@ -1,0 +1,199 @@
+{
+  "hindi_top1_regressions": [
+    {
+      "case_id": "preference-lunch-01|hi|hi",
+      "query": "माया दोपहर के खाने में आम तौर पर क्या खाते हैं?",
+      "expected_answer": "राजमा चावल",
+      "query_bm25_preprocessing": "आम पर",
+      "gold_text": "दोपहर के खाने में माया की पसंद राजमा चावल है।",
+      "gold_bm25_preprocessing": "",
+      "dense_gold_rank": 1,
+      "hybrid_gold_rank": 6,
+      "gold_keyword_hit": false,
+      "gold_hybrid_score": {
+        "record_id": "preference-lunch-01-gold",
+        "score": 0.4027797119469962,
+        "score_details": {
+          "semantic_score": 0.8055594238939924,
+          "bm25_score": 0.0,
+          "entity_boost": 0.0,
+          "raw_score": 0.8055594238939924,
+          "max_possible_score": 2.0,
+          "final_score": 0.4027797119469962,
+          "threshold": 0.1
+        }
+      },
+      "hybrid_top_result": {
+        "record_id": "preference-commute-01-gold",
+        "score": 0.8071379114118846,
+        "score_details": {
+          "semantic_score": 0.6253912652787899,
+          "bm25_score": 0.9888845575449795,
+          "entity_boost": 0.0,
+          "raw_score": 1.6142758228237692,
+          "max_possible_score": 2.0,
+          "final_score": 0.8071379114118846,
+          "threshold": 0.1
+        }
+      },
+      "hybrid_top_text": "काम पर जाने के लिए माया की पसंद मेट्रो है।",
+      "hybrid_top_bm25_preprocessing": "पर"
+    },
+    {
+      "case_id": "preference-lunch-03|hi|hi",
+      "query": "काव्या दोपहर के खाने में आम तौर पर क्या खाते हैं?",
+      "expected_answer": "पनीर सैंडविच",
+      "query_bm25_preprocessing": "आम पर",
+      "gold_text": "दोपहर के खाने में काव्या की पसंद पनीर सैंडविच है।",
+      "gold_bm25_preprocessing": "",
+      "dense_gold_rank": 1,
+      "hybrid_gold_rank": 5,
+      "gold_keyword_hit": false,
+      "gold_hybrid_score": {
+        "record_id": "preference-lunch-03-gold",
+        "score": 0.3759842450848895,
+        "score_details": {
+          "semantic_score": 0.751968490169779,
+          "bm25_score": 0.0,
+          "entity_boost": 0.0,
+          "raw_score": 0.751968490169779,
+          "max_possible_score": 2.0,
+          "final_score": 0.3759842450848895,
+          "threshold": 0.1
+        }
+      },
+      "hybrid_top_result": {
+        "record_id": "preference-commute-03-gold",
+        "score": 0.7780219788883447,
+        "score_details": {
+          "semantic_score": 0.5673980826163161,
+          "bm25_score": 0.9886458751603734,
+          "entity_boost": 0.0,
+          "raw_score": 1.5560439577766894,
+          "max_possible_score": 2.0,
+          "final_score": 0.7780219788883447,
+          "threshold": 0.1
+        }
+      },
+      "hybrid_top_text": "काम पर जाने के लिए काव्या की पसंद बस है।",
+      "hybrid_top_bm25_preprocessing": "पर बस"
+    },
+    {
+      "case_id": "preference-lunch-04|hi|hi",
+      "query": "रोहन दोपहर के खाने में आम तौर पर क्या खाते हैं?",
+      "expected_answer": "छोले भटूरे",
+      "query_bm25_preprocessing": "आम पर",
+      "gold_text": "दोपहर के खाने में रोहन की पसंद छोले भटूरे है।",
+      "gold_bm25_preprocessing": "",
+      "dense_gold_rank": 1,
+      "hybrid_gold_rank": 6,
+      "gold_keyword_hit": false,
+      "gold_hybrid_score": {
+        "record_id": "preference-lunch-04-gold",
+        "score": 0.3876738056137073,
+        "score_details": {
+          "semantic_score": 0.7753476112274146,
+          "bm25_score": 0.0,
+          "entity_boost": 0.0,
+          "raw_score": 0.7753476112274146,
+          "max_possible_score": 2.0,
+          "final_score": 0.3876738056137073,
+          "threshold": 0.1
+        }
+      },
+      "hybrid_top_result": {
+        "record_id": "preference-commute-04-gold",
+        "score": 0.755523618177546,
+        "score_details": {
+          "semantic_score": 0.5221626788101124,
+          "bm25_score": 0.9888845575449795,
+          "entity_boost": 0.0,
+          "raw_score": 1.511047236355092,
+          "max_possible_score": 2.0,
+          "final_score": 0.755523618177546,
+          "threshold": 0.1
+        }
+      },
+      "hybrid_top_text": "काम पर जाने के लिए रोहन की पसंद स्कूटर है।",
+      "hybrid_top_bm25_preprocessing": "पर"
+    },
+    {
+      "case_id": "preference-lunch-05|hi|hi",
+      "query": "सना दोपहर के खाने में आम तौर पर क्या खाते हैं?",
+      "expected_answer": "इडली सांभर",
+      "query_bm25_preprocessing": "आम पर",
+      "gold_text": "दोपहर के खाने में सना की पसंद इडली सांभर है।",
+      "gold_bm25_preprocessing": "",
+      "dense_gold_rank": 1,
+      "hybrid_gold_rank": 7,
+      "gold_keyword_hit": false,
+      "gold_hybrid_score": {
+        "record_id": "preference-lunch-05-gold",
+        "score": 0.38332151261141323,
+        "score_details": {
+          "semantic_score": 0.7666430252228265,
+          "bm25_score": 0.0,
+          "entity_boost": 0.0,
+          "raw_score": 0.7666430252228265,
+          "max_possible_score": 2.0,
+          "final_score": 0.38332151261141323,
+          "threshold": 0.1
+        }
+      },
+      "hybrid_top_result": {
+        "record_id": "preference-commute-05-gold",
+        "score": 0.7888640504005827,
+        "score_details": {
+          "semantic_score": 0.5888435432561859,
+          "bm25_score": 0.9888845575449795,
+          "entity_boost": 0.0,
+          "raw_score": 1.5777281008011654,
+          "max_possible_score": 2.0,
+          "final_score": 0.7888640504005827,
+          "threshold": 0.1
+        }
+      },
+      "hybrid_top_text": "काम पर जाने के लिए सना की पसंद पैदल जाना है।",
+      "hybrid_top_bm25_preprocessing": "पर"
+    }
+  ],
+  "hindi_exact_identifier_example": {
+    "case_id": "identifier-train-01|hi|hi",
+    "query": "बुकिंग नंबर TR-4101A वाली ट्रेन कब निकलती है?",
+    "expected_answer": "शाम 7 बजे",
+    "query_bm25_preprocessing": "कब",
+    "gold_text": "बुकिंग नंबर TR-4101A वाली ट्रेन शाम 7 बजे निकलती है।",
+    "gold_bm25_preprocessing": "7",
+    "dense_gold_rank": 1,
+    "hybrid_gold_rank": 1,
+    "gold_keyword_hit": false,
+    "gold_hybrid_score": {
+      "record_id": "identifier-train-01-gold",
+      "score": 0.8270241450580118,
+      "score_details": {
+        "semantic_score": 0.8270241450580118,
+        "bm25_score": 0.0,
+        "entity_boost": 0.0,
+        "raw_score": 0.8270241450580118,
+        "max_possible_score": 1.0,
+        "final_score": 0.8270241450580118,
+        "threshold": 0.1
+      }
+    },
+    "hybrid_top_result": {
+      "record_id": "identifier-train-01-gold",
+      "score": 0.8270241450580118,
+      "score_details": {
+        "semantic_score": 0.8270241450580118,
+        "bm25_score": 0.0,
+        "entity_boost": 0.0,
+        "raw_score": 0.8270241450580118,
+        "max_possible_score": 1.0,
+        "final_score": 0.8270241450580118,
+        "threshold": 0.1
+      }
+    },
+    "hybrid_top_text": "बुकिंग नंबर TR-4101A वाली ट्रेन शाम 7 बजे निकलती है।",
+    "hybrid_top_bm25_preprocessing": "7"
+  }
+}

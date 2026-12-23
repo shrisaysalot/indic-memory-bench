@@ -1,0 +1,42 @@
+{
+  "hindi_top1_regressions": [],
+  "hindi_exact_identifier_example": {
+    "case_id": "identifier-train-01|hi|hi",
+    "query": "बुकिंग नंबर TR-4101A वाली ट्रेन कब निकलती है?",
+    "expected_answer": "शाम 7 बजे",
+    "query_bm25_preprocessing": "बुकिंग नंबर tr-4101a वाली ट्रेन कब निकलती है?",
+    "gold_text": "बुकिंग नंबर TR-4101A वाली ट्रेन शाम 7 बजे निकलती है।",
+    "gold_bm25_preprocessing": "बुकिंग नंबर tr-4101a वाली ट्रेन शाम 7 बजे निकलती है।",
+    "dense_gold_rank": 1,
+    "hybrid_gold_rank": 1,
+    "gold_keyword_hit": true,
+    "gold_hybrid_score": {
+      "record_id": "identifier-train-01-gold",
+      "score": 0.9135120725290059,
+      "score_details": {
+        "semantic_score": 0.8270241450580118,
+        "bm25_score": 1.0,
+        "entity_boost": 0.0,
+        "raw_score": 1.8270241450580118,
+        "max_possible_score": 2.0,
+        "final_score": 0.9135120725290059,
+        "threshold": 0.1
+      }
+    },
+    "hybrid_top_result": {
+      "record_id": "identifier-train-01-gold",
+      "score": 0.9135120725290059,
+      "score_details": {
+        "semantic_score": 0.8270241450580118,
+        "bm25_score": 1.0,
+        "entity_boost": 0.0,
+        "raw_score": 1.8270241450580118,
+        "max_possible_score": 2.0,
+        "final_score": 0.9135120725290059,
+        "threshold": 0.1
+      }
+    },
+    "hybrid_top_text": "बुकिंग नंबर TR-4101A वाली ट्रेन शाम 7 बजे निकलती है।",
+    "hybrid_top_bm25_preprocessing": "बुकिंग नंबर tr-4101a वाली ट्रेन शाम 7 बजे निकलती है।"
+  }
+}

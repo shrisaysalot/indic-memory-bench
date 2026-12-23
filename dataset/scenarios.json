@@ -1,0 +1,1630 @@
+{
+  "version": 1,
+  "languages": [
+    "en",
+    "hi",
+    "roman"
+  ],
+  "scenarios": [
+    {
+      "id": "preference-drink-01",
+      "category": "preference",
+      "kind": "drink",
+      "answer": {
+        "en": "masala tea",
+        "hi": "मसाला चाय",
+        "roman": "masala chai"
+      },
+      "gold_id": "preference-drink-01-gold",
+      "distractor_id": "preference-drink-01-negative",
+      "memory": {
+        "en": "Maya prefers masala tea at breakfast.",
+        "hi": "नाश्ते में माया को मसाला चाय पसंद है।",
+        "roman": "Nashte mein Maya ko masala chai pasand hai."
+      },
+      "query": {
+        "en": "What does Maya like to drink at breakfast?",
+        "hi": "नाश्ते में माया क्या पीना पसंद करते हैं?",
+        "roman": "Nashte mein Maya kya peena pasand karte hain?"
+      },
+      "distractor": {
+        "en": "Maya prefers lemonade in the evening.",
+        "hi": "शाम को माया को नींबू पानी पसंद है।",
+        "roman": "Shaam ko Maya ko nimbu pani pasand hai."
+      }
+    },
+    {
+      "id": "preference-drink-02",
+      "category": "preference",
+      "kind": "drink",
+      "answer": {
+        "en": "black coffee",
+        "hi": "काली कॉफी",
+        "roman": "black coffee"
+      },
+      "gold_id": "preference-drink-02-gold",
+      "distractor_id": "preference-drink-02-negative",
+      "memory": {
+        "en": "Aman prefers black coffee at breakfast.",
+        "hi": "नाश्ते में अमन को काली कॉफी पसंद है।",
+        "roman": "Nashte mein Aman ko black coffee pasand hai."
+      },
+      "query": {
+        "en": "What does Aman like to drink at breakfast?",
+        "hi": "नाश्ते में अमन क्या पीना पसंद करते हैं?",
+        "roman": "Nashte mein Aman kya peena pasand karte hain?"
+      },
+      "distractor": {
+        "en": "Aman prefers green tea in the evening.",
+        "hi": "शाम को अमन को हरी चाय पसंद है।",
+        "roman": "Shaam ko Aman ko hari chai pasand hai."
+      }
+    },
+    {
+      "id": "preference-drink-03",
+      "category": "preference",
+      "kind": "drink",
+      "answer": {
+        "en": "orange juice",
+        "hi": "संतरे का जूस",
+        "roman": "santre ka juice"
+      },
+      "gold_id": "preference-drink-03-gold",
+      "distractor_id": "preference-drink-03-negative",
+      "memory": {
+        "en": "Kavya prefers orange juice at breakfast.",
+        "hi": "नाश्ते में काव्या को संतरे का जूस पसंद है।",
+        "roman": "Nashte mein Kavya ko santre ka juice pasand hai."
+      },
+      "query": {
+        "en": "What does Kavya like to drink at breakfast?",
+        "hi": "नाश्ते में काव्या क्या पीना पसंद करते हैं?",
+        "roman": "Nashte mein Kavya kya peena pasand karte hain?"
+      },
+      "distractor": {
+        "en": "Kavya prefers milk in the evening.",
+        "hi": "शाम को काव्या को दूध पसंद है।",
+        "roman": "Shaam ko Kavya ko doodh pasand hai."
+      }
+    },
+    {
+      "id": "preference-drink-04",
+      "category": "preference",
+      "kind": "drink",
+      "answer": {
+        "en": "hot chocolate",
+        "hi": "हॉट चॉकलेट",
+        "roman": "hot chocolate"
+      },
+      "gold_id": "preference-drink-04-gold",
+      "distractor_id": "preference-drink-04-negative",
+      "memory": {
+        "en": "Rohan prefers hot chocolate at breakfast.",
+        "hi": "नाश्ते में रोहन को हॉट चॉकलेट पसंद है।",
+        "roman": "Nashte mein Rohan ko hot chocolate pasand hai."
+      },
+      "query": {
+        "en": "What does Rohan like to drink at breakfast?",
+        "hi": "नाश्ते में रोहन क्या पीना पसंद करते हैं?",
+        "roman": "Nashte mein Rohan kya peena pasand karte hain?"
+      },
+      "distractor": {
+        "en": "Rohan prefers buttermilk in the evening.",
+        "hi": "शाम को रोहन को छाछ पसंद है।",
+        "roman": "Shaam ko Rohan ko chhachh pasand hai."
+      }
+    },
+    {
+      "id": "preference-drink-05",
+      "category": "preference",
+      "kind": "drink",
+      "answer": {
+        "en": "ginger tea",
+        "hi": "अदरक की चाय",
+        "roman": "adrak ki chai"
+      },
+      "gold_id": "preference-drink-05-gold",
+      "distractor_id": "preference-drink-05-negative",
+      "memory": {
+        "en": "Sana prefers ginger tea at breakfast.",
+        "hi": "नाश्ते में सना को अदरक की चाय पसंद है।",
+        "roman": "Nashte mein Sana ko adrak ki chai pasand hai."
+      },
+      "query": {
+        "en": "What does Sana like to drink at breakfast?",
+        "hi": "नाश्ते में सना क्या पीना पसंद करते हैं?",
+        "roman": "Nashte mein Sana kya peena pasand karte hain?"
+      },
+      "distractor": {
+        "en": "Sana prefers coconut water in the evening.",
+        "hi": "शाम को सना को नारियल पानी पसंद है।",
+        "roman": "Shaam ko Sana ko nariyal pani pasand hai."
+      }
+    },
+    {
+      "id": "preference-lunch-01",
+      "category": "preference",
+      "kind": "lunch",
+      "answer": {
+        "en": "rajma rice",
+        "hi": "राजमा चावल",
+        "roman": "rajma chawal"
+      },
+      "gold_id": "preference-lunch-01-gold",
+      "distractor_id": "preference-lunch-01-negative",
+      "memory": {
+        "en": "For lunch, Maya usually chooses rajma rice.",
+        "hi": "दोपहर के खाने में माया की पसंद राजमा चावल है।",
+        "roman": "Dopahar ke khane mein Maya ki pasand rajma chawal hai."
+      },
+      "query": {
+        "en": "What is Maya's usual lunch?",
+        "hi": "माया दोपहर के खाने में आम तौर पर क्या खाते हैं?",
+        "roman": "Maya dopahar ke khane mein aam taur par kya khate hain?"
+      },
+      "distractor": {
+        "en": "For dinner, Maya usually chooses dal roti.",
+        "hi": "रात के खाने में माया की पसंद दाल रोटी है।",
+        "roman": "Raat ke khane mein Maya ki pasand dal roti hai."
+      }
+    },
+    {
+      "id": "preference-lunch-02",
+      "category": "preference",
+      "kind": "lunch",
+      "answer": {
+        "en": "vegetable pulao",
+        "hi": "सब्ज़ी पुलाव",
+        "roman": "sabzi pulao"
+      },
+      "gold_id": "preference-lunch-02-gold",
+      "distractor_id": "preference-lunch-02-negative",
+      "memory": {
+        "en": "For lunch, Aman usually chooses vegetable pulao.",
+        "hi": "दोपहर के खाने में अमन की पसंद सब्ज़ी पुलाव है।",
+        "roman": "Dopahar ke khane mein Aman ki pasand sabzi pulao hai."
+      },
+      "query": {
+        "en": "What is Aman's usual lunch?",
+        "hi": "अमन दोपहर के खाने में आम तौर पर क्या खाते हैं?",
+        "roman": "Aman dopahar ke khane mein aam taur par kya khate hain?"
+      },
+      "distractor": {
+        "en": "For dinner, Aman usually chooses khichdi.",
+        "hi": "रात के खाने में अमन की पसंद खिचड़ी है।",
+        "roman": "Raat ke khane mein Aman ki pasand khichdi hai."
+      }
+    },
+    {
+      "id": "preference-lunch-03",
+      "category": "preference",
+      "kind": "lunch",
+      "answer": {
+        "en": "paneer sandwich",
+        "hi": "पनीर सैंडविच",
+        "roman": "paneer sandwich"
+      },
+      "gold_id": "preference-lunch-03-gold",
+      "distractor_id": "preference-lunch-03-negative",
+      "memory": {
+        "en": "For lunch, Kavya usually chooses paneer sandwich.",
+        "hi": "दोपहर के खाने में काव्या की पसंद पनीर सैंडविच है।",
+        "roman": "Dopahar ke khane mein Kavya ki pasand paneer sandwich hai."
+      },
+      "query": {
+        "en": "What is Kavya's usual lunch?",
+        "hi": "काव्या दोपहर के खाने में आम तौर पर क्या खाते हैं?",
+        "roman": "Kavya dopahar ke khane mein aam taur par kya khate hain?"
+      },
+      "distractor": {
+        "en": "For dinner, Kavya usually chooses noodles.",
+        "hi": "रात के खाने में काव्या की पसंद नूडल्स है।",
+        "roman": "Raat ke khane mein Kavya ki pasand noodles hai."
+      }
+    },
+    {
+      "id": "preference-lunch-04",
+      "category": "preference",
+      "kind": "lunch",
+      "answer": {
+        "en": "chole bhature",
+        "hi": "छोले भटूरे",
+        "roman": "chole bhature"
+      },
+      "gold_id": "preference-lunch-04-gold",
+      "distractor_id": "preference-lunch-04-negative",
+      "memory": {
+        "en": "For lunch, Rohan usually chooses chole bhature.",
+        "hi": "दोपहर के खाने में रोहन की पसंद छोले भटूरे है।",
+        "roman": "Dopahar ke khane mein Rohan ki pasand chole bhature hai."
+      },
+      "query": {
+        "en": "What is Rohan's usual lunch?",
+        "hi": "रोहन दोपहर के खाने में आम तौर पर क्या खाते हैं?",
+        "roman": "Rohan dopahar ke khane mein aam taur par kya khate hain?"
+      },
+      "distractor": {
+        "en": "For dinner, Rohan usually chooses vegetable soup.",
+        "hi": "रात के खाने में रोहन की पसंद सब्ज़ी का सूप है।",
+        "roman": "Raat ke khane mein Rohan ki pasand sabzi ka soup hai."
+      }
+    },
+    {
+      "id": "preference-lunch-05",
+      "category": "preference",
+      "kind": "lunch",
+      "answer": {
+        "en": "idli sambar",
+        "hi": "इडली सांभर",
+        "roman": "idli sambar"
+      },
+      "gold_id": "preference-lunch-05-gold",
+      "distractor_id": "preference-lunch-05-negative",
+      "memory": {
+        "en": "For lunch, Sana usually chooses idli sambar.",
+        "hi": "दोपहर के खाने में सना की पसंद इडली सांभर है।",
+        "roman": "Dopahar ke khane mein Sana ki pasand idli sambar hai."
+      },
+      "query": {
+        "en": "What is Sana's usual lunch?",
+        "hi": "सना दोपहर के खाने में आम तौर पर क्या खाते हैं?",
+        "roman": "Sana dopahar ke khane mein aam taur par kya khate hain?"
+      },
+      "distractor": {
+        "en": "For dinner, Sana usually chooses dosa.",
+        "hi": "रात के खाने में सना की पसंद डोसा है।",
+        "roman": "Raat ke khane mein Sana ki pasand dosa hai."
+      }
+    },
+    {
+      "id": "preference-commute-01",
+      "category": "preference",
+      "kind": "commute",
+      "answer": {
+        "en": "the metro",
+        "hi": "मेट्रो",
+        "roman": "metro"
+      },
+      "gold_id": "preference-commute-01-gold",
+      "distractor_id": "preference-commute-01-negative",
+      "memory": {
+        "en": "Maya's preferred way to commute to work is the metro.",
+        "hi": "काम पर जाने के लिए माया की पसंद मेट्रो है।",
+        "roman": "Kaam par jaane ke liye Maya ki pasand metro hai."
+      },
+      "query": {
+        "en": "How does Maya prefer to travel to work?",
+        "hi": "माया काम पर कैसे जाना पसंद करते हैं?",
+        "roman": "Maya kaam par kaise jaana pasand karte hain?"
+      },
+      "distractor": {
+        "en": "For weekend outings, Maya prefers a taxi.",
+        "hi": "सप्ताहांत में घूमने जाने के लिए माया की पसंद टैक्सी है।",
+        "roman": "Weekend mein ghoomne jaane ke liye Maya ki pasand taxi hai."
+      }
+    },
+    {
+      "id": "preference-commute-02",
+      "category": "preference",
+      "kind": "commute",
+      "answer": {
+        "en": "a bicycle",
+        "hi": "साइकिल",
+        "roman": "cycle"
+      },
+      "gold_id": "preference-commute-02-gold",
+      "distractor_id": "preference-commute-02-negative",
+      "memory": {
+        "en": "Aman's preferred way to commute to work is a bicycle.",
+        "hi": "काम पर जाने के लिए अमन की पसंद साइकिल है।",
+        "roman": "Kaam par jaane ke liye Aman ki pasand cycle hai."
+      },
+      "query": {
+        "en": "How does Aman prefer to travel to work?",
+        "hi": "अमन काम पर कैसे जाना पसंद करते हैं?",
+        "roman": "Aman kaam par kaise jaana pasand karte hain?"
+      },
+      "distractor": {
+        "en": "For weekend outings, Aman prefers the bus.",
+        "hi": "सप्ताहांत में घूमने जाने के लिए अमन की पसंद बस है।",
+        "roman": "Weekend mein ghoomne jaane ke liye Aman ki pasand bus hai."
+      }
+    },
+    {
+      "id": "preference-commute-03",
+      "category": "preference",
+      "kind": "commute",
+      "answer": {
+        "en": "the bus",
+        "hi": "बस",
+        "roman": "bus"
+      },
+      "gold_id": "preference-commute-03-gold",
+      "distractor_id": "preference-commute-03-negative",
+      "memory": {
+        "en": "Kavya's preferred way to commute to work is the bus.",
+        "hi": "काम पर जाने के लिए काव्या की पसंद बस है।",
+        "roman": "Kaam par jaane ke liye Kavya ki pasand bus hai."
+      },
+      "query": {
+        "en": "How does Kavya prefer to travel to work?",
+        "hi": "काव्या काम पर कैसे जाना पसंद करते हैं?",
+        "roman": "Kavya kaam par kaise jaana pasand karte hain?"
+      },
+      "distractor": {
+        "en": "For weekend outings, Kavya prefers an auto-rickshaw.",
+        "hi": "सप्ताहांत में घूमने जाने के लिए काव्या की पसंद ऑटो रिक्शा है।",
+        "roman": "Weekend mein ghoomne jaane ke liye Kavya ki pasand auto rickshaw hai."
+      }
+    },
+    {
+      "id": "preference-commute-04",
+      "category": "preference",
+      "kind": "commute",
+      "answer": {
+        "en": "a scooter",
+        "hi": "स्कूटर",
+        "roman": "scooter"
+      },
+      "gold_id": "preference-commute-04-gold",
+      "distractor_id": "preference-commute-04-negative",
+      "memory": {
+        "en": "Rohan's preferred way to commute to work is a scooter.",
+        "hi": "काम पर जाने के लिए रोहन की पसंद स्कूटर है।",
+        "roman": "Kaam par jaane ke liye Rohan ki pasand scooter hai."
+      },
+      "query": {
+        "en": "How does Rohan prefer to travel to work?",
+        "hi": "रोहन काम पर कैसे जाना पसंद करते हैं?",
+        "roman": "Rohan kaam par kaise jaana pasand karte hain?"
+      },
+      "distractor": {
+        "en": "For weekend outings, Rohan prefers the metro.",
+        "hi": "सप्ताहांत में घूमने जाने के लिए रोहन की पसंद मेट्रो है।",
+        "roman": "Weekend mein ghoomne jaane ke liye Rohan ki pasand metro hai."
+      }
+    },
+    {
+      "id": "preference-commute-05",
+      "category": "preference",
+      "kind": "commute",
+      "answer": {
+        "en": "walking",
+        "hi": "पैदल जाना",
+        "roman": "paidal jana"
+      },
+      "gold_id": "preference-commute-05-gold",
+      "distractor_id": "preference-commute-05-negative",
+      "memory": {
+        "en": "Sana's preferred way to commute to work is walking.",
+        "hi": "काम पर जाने के लिए सना की पसंद पैदल जाना है।",
+        "roman": "Kaam par jaane ke liye Sana ki pasand paidal jana hai."
+      },
+      "query": {
+        "en": "How does Sana prefer to travel to work?",
+        "hi": "सना काम पर कैसे जाना पसंद करते हैं?",
+        "roman": "Sana kaam par kaise jaana pasand karte hain?"
+      },
+      "distractor": {
+        "en": "For weekend outings, Sana prefers a bicycle.",
+        "hi": "सप्ताहांत में घूमने जाने के लिए सना की पसंद साइकिल है।",
+        "roman": "Weekend mein ghoomne jaane ke liye Sana ki pasand cycle hai."
+      }
+    },
+    {
+      "id": "preference-weekend-01",
+      "category": "preference",
+      "kind": "weekend",
+      "answer": {
+        "en": "playing badminton",
+        "hi": "बैडमिंटन खेलना",
+        "roman": "badminton khelna"
+      },
+      "gold_id": "preference-weekend-01-gold",
+      "distractor_id": "preference-weekend-01-negative",
+      "memory": {
+        "en": "On weekends, Maya enjoys playing badminton.",
+        "hi": "सप्ताहांत में माया को बैडमिंटन खेलना पसंद है।",
+        "roman": "Weekend mein Maya ko badminton khelna pasand hai."
+      },
+      "query": {
+        "en": "What does Maya enjoy doing on weekends?",
+        "hi": "सप्ताहांत में माया क्या करना पसंद करते हैं?",
+        "roman": "Weekend mein Maya kya karna pasand karte hain?"
+      },
+      "distractor": {
+        "en": "On weekdays after work, Maya enjoys reading novels.",
+        "hi": "हफ्ते के काम वाले दिनों में काम के बाद माया को उपन्यास पढ़ना पसंद है।",
+        "roman": "Hafta ke kaam wale dinon mein kaam ke baad Maya ko upanyas padhna pasand hai."
+      }
+    },
+    {
+      "id": "preference-weekend-02",
+      "category": "preference",
+      "kind": "weekend",
+      "answer": {
+        "en": "going hiking",
+        "hi": "पहाड़ों पर घूमना",
+        "roman": "pahadon par ghoomna"
+      },
+      "gold_id": "preference-weekend-02-gold",
+      "distractor_id": "preference-weekend-02-negative",
+      "memory": {
+        "en": "On weekends, Aman enjoys going hiking.",
+        "hi": "सप्ताहांत में अमन को पहाड़ों पर घूमना पसंद है।",
+        "roman": "Weekend mein Aman ko pahadon par ghoomna pasand hai."
+      },
+      "query": {
+        "en": "What does Aman enjoy doing on weekends?",
+        "hi": "सप्ताहांत में अमन क्या करना पसंद करते हैं?",
+        "roman": "Weekend mein Aman kya karna pasand karte hain?"
+      },
+      "distractor": {
+        "en": "On weekdays after work, Aman enjoys painting.",
+        "hi": "हफ्ते के काम वाले दिनों में काम के बाद अमन को चित्र बनाना पसंद है।",
+        "roman": "Hafta ke kaam wale dinon mein kaam ke baad Aman ko chitra banana pasand hai."
+      }
+    },
+    {
+      "id": "preference-weekend-03",
+      "category": "preference",
+      "kind": "weekend",
+      "answer": {
+        "en": "baking cakes",
+        "hi": "केक बनाना",
+        "roman": "cake banana"
+      },
+      "gold_id": "preference-weekend-03-gold",
+      "distractor_id": "preference-weekend-03-negative",
+      "memory": {
+        "en": "On weekends, Kavya enjoys baking cakes.",
+        "hi": "सप्ताहांत में काव्या को केक बनाना पसंद है।",
+        "roman": "Weekend mein Kavya ko cake banana pasand hai."
+      },
+      "query": {
+        "en": "What does Kavya enjoy doing on weekends?",
+        "hi": "सप्ताहांत में काव्या क्या करना पसंद करते हैं?",
+        "roman": "Weekend mein Kavya kya karna pasand karte hain?"
+      },
+      "distractor": {
+        "en": "On weekdays after work, Kavya enjoys listening to music.",
+        "hi": "हफ्ते के काम वाले दिनों में काम के बाद काव्या को संगीत सुनना पसंद है।",
+        "roman": "Hafta ke kaam wale dinon mein kaam ke baad Kavya ko sangeet sunna pasand hai."
+      }
+    },
+    {
+      "id": "preference-weekend-04",
+      "category": "preference",
+      "kind": "weekend",
+      "answer": {
+        "en": "swimming",
+        "hi": "तैरना",
+        "roman": "tairna"
+      },
+      "gold_id": "preference-weekend-04-gold",
+      "distractor_id": "preference-weekend-04-negative",
+      "memory": {
+        "en": "On weekends, Rohan enjoys swimming.",
+        "hi": "सप्ताहांत में रोहन को तैरना पसंद है।",
+        "roman": "Weekend mein Rohan ko tairna pasand hai."
+      },
+      "query": {
+        "en": "What does Rohan enjoy doing on weekends?",
+        "hi": "सप्ताहांत में रोहन क्या करना पसंद करते हैं?",
+        "roman": "Weekend mein Rohan kya karna pasand karte hain?"
+      },
+      "distractor": {
+        "en": "On weekdays after work, Rohan enjoys playing chess.",
+        "hi": "हफ्ते के काम वाले दिनों में काम के बाद रोहन को शतरंज खेलना पसंद है।",
+        "roman": "Hafta ke kaam wale dinon mein kaam ke baad Rohan ko shatranj khelna pasand hai."
+      }
+    },
+    {
+      "id": "preference-weekend-05",
+      "category": "preference",
+      "kind": "weekend",
+      "answer": {
+        "en": "gardening",
+        "hi": "बागवानी करना",
+        "roman": "bagwani karna"
+      },
+      "gold_id": "preference-weekend-05-gold",
+      "distractor_id": "preference-weekend-05-negative",
+      "memory": {
+        "en": "On weekends, Sana enjoys gardening.",
+        "hi": "सप्ताहांत में सना को बागवानी करना पसंद है।",
+        "roman": "Weekend mein Sana ko bagwani karna pasand hai."
+      },
+      "query": {
+        "en": "What does Sana enjoy doing on weekends?",
+        "hi": "सप्ताहांत में सना क्या करना पसंद करते हैं?",
+        "roman": "Weekend mein Sana kya karna pasand karte hain?"
+      },
+      "distractor": {
+        "en": "On weekdays after work, Sana enjoys watching documentaries.",
+        "hi": "हफ्ते के काम वाले दिनों में काम के बाद सना को डॉक्यूमेंट्री देखना पसंद है।",
+        "roman": "Hafta ke kaam wale dinon mein kaam ke baad Sana ko documentary dekhna pasand hai."
+      }
+    },
+    {
+      "id": "identifier-train-01",
+      "category": "identifier",
+      "kind": "train",
+      "answer": {
+        "en": "7 PM",
+        "hi": "शाम 7 बजे",
+        "roman": "shaam 7 baje"
+      },
+      "gold_id": "identifier-train-01-gold",
+      "distractor_id": "identifier-train-01-negative",
+      "memory": {
+        "en": "The train with booking reference TR-4101A departs at 7 PM.",
+        "hi": "बुकिंग नंबर TR-4101A वाली ट्रेन शाम 7 बजे निकलती है।",
+        "roman": "Booking number TR-4101A wali train shaam 7 baje nikalti hai."
+      },
+      "query": {
+        "en": "When does the train booked as TR-4101A depart?",
+        "hi": "बुकिंग नंबर TR-4101A वाली ट्रेन कब निकलती है?",
+        "roman": "Booking number TR-4101A wali train kab nikalti hai?"
+      },
+      "distractor": {
+        "en": "The train with booking reference TR-4101B departs at 4 PM.",
+        "hi": "बुकिंग नंबर TR-4101B वाली ट्रेन शाम 4 बजे निकलती है।",
+        "roman": "Booking number TR-4101B wali train shaam 4 baje nikalti hai."
+      }
+    },
+    {
+      "id": "identifier-train-02",
+      "category": "identifier",
+      "kind": "train",
+      "answer": {
+        "en": "6 AM",
+        "hi": "सुबह 6 बजे",
+        "roman": "subah 6 baje"
+      },
+      "gold_id": "identifier-train-02-gold",
+      "distractor_id": "identifier-train-02-negative",
+      "memory": {
+        "en": "The train with booking reference TR-4102A departs at 6 AM.",
+        "hi": "बुकिंग नंबर TR-4102A वाली ट्रेन सुबह 6 बजे निकलती है।",
+        "roman": "Booking number TR-4102A wali train subah 6 baje nikalti hai."
+      },
+      "query": {
+        "en": "When does the train booked as TR-4102A depart?",
+        "hi": "बुकिंग नंबर TR-4102A वाली ट्रेन कब निकलती है?",
+        "roman": "Booking number TR-4102A wali train kab nikalti hai?"
+      },
+      "distractor": {
+        "en": "The train with booking reference TR-4102B departs at 9 AM.",
+        "hi": "बुकिंग नंबर TR-4102B वाली ट्रेन सुबह 9 बजे निकलती है।",
+        "roman": "Booking number TR-4102B wali train subah 9 baje nikalti hai."
+      }
+    },
+    {
+      "id": "identifier-train-03",
+      "category": "identifier",
+      "kind": "train",
+      "answer": {
+        "en": "2 PM",
+        "hi": "दोपहर 2 बजे",
+        "roman": "dopahar 2 baje"
+      },
+      "gold_id": "identifier-train-03-gold",
+      "distractor_id": "identifier-train-03-negative",
+      "memory": {
+        "en": "The train with booking reference TR-4103A departs at 2 PM.",
+        "hi": "बुकिंग नंबर TR-4103A वाली ट्रेन दोपहर 2 बजे निकलती है।",
+        "roman": "Booking number TR-4103A wali train dopahar 2 baje nikalti hai."
+      },
+      "query": {
+        "en": "When does the train booked as TR-4103A depart?",
+        "hi": "बुकिंग नंबर TR-4103A वाली ट्रेन कब निकलती है?",
+        "roman": "Booking number TR-4103A wali train kab nikalti hai?"
+      },
+      "distractor": {
+        "en": "The train with booking reference TR-4103B departs at 11 AM.",
+        "hi": "बुकिंग नंबर TR-4103B वाली ट्रेन सुबह 11 बजे निकलती है।",
+        "roman": "Booking number TR-4103B wali train subah 11 baje nikalti hai."
+      }
+    },
+    {
+      "id": "identifier-train-04",
+      "category": "identifier",
+      "kind": "train",
+      "answer": {
+        "en": "10 PM",
+        "hi": "रात 10 बजे",
+        "roman": "raat 10 baje"
+      },
+      "gold_id": "identifier-train-04-gold",
+      "distractor_id": "identifier-train-04-negative",
+      "memory": {
+        "en": "The train with booking reference TR-4104A departs at 10 PM.",
+        "hi": "बुकिंग नंबर TR-4104A वाली ट्रेन रात 10 बजे निकलती है।",
+        "roman": "Booking number TR-4104A wali train raat 10 baje nikalti hai."
+      },
+      "query": {
+        "en": "When does the train booked as TR-4104A depart?",
+        "hi": "बुकिंग नंबर TR-4104A वाली ट्रेन कब निकलती है?",
+        "roman": "Booking number TR-4104A wali train kab nikalti hai?"
+      },
+      "distractor": {
+        "en": "The train with booking reference TR-4104B departs at 8 PM.",
+        "hi": "बुकिंग नंबर TR-4104B वाली ट्रेन रात 8 बजे निकलती है।",
+        "roman": "Booking number TR-4104B wali train raat 8 baje nikalti hai."
+      }
+    },
+    {
+      "id": "identifier-train-05",
+      "category": "identifier",
+      "kind": "train",
+      "answer": {
+        "en": "12 noon",
+        "hi": "दोपहर 12 बजे",
+        "roman": "dopahar 12 baje"
+      },
+      "gold_id": "identifier-train-05-gold",
+      "distractor_id": "identifier-train-05-negative",
+      "memory": {
+        "en": "The train with booking reference TR-4105A departs at 12 noon.",
+        "hi": "बुकिंग नंबर TR-4105A वाली ट्रेन दोपहर 12 बजे निकलती है।",
+        "roman": "Booking number TR-4105A wali train dopahar 12 baje nikalti hai."
+      },
+      "query": {
+        "en": "When does the train booked as TR-4105A depart?",
+        "hi": "बुकिंग नंबर TR-4105A वाली ट्रेन कब निकलती है?",
+        "roman": "Booking number TR-4105A wali train kab nikalti hai?"
+      },
+      "distractor": {
+        "en": "The train with booking reference TR-4105B departs at 3 PM.",
+        "hi": "बुकिंग नंबर TR-4105B वाली ट्रेन दोपहर 3 बजे निकलती है।",
+        "roman": "Booking number TR-4105B wali train dopahar 3 baje nikalti hai."
+      }
+    },
+    {
+      "id": "identifier-support-01",
+      "category": "identifier",
+      "kind": "support",
+      "answer": {
+        "en": "awaiting a refund",
+        "hi": "रिफंड का इंतज़ार",
+        "roman": "refund ka intezar"
+      },
+      "gold_id": "identifier-support-01-gold",
+      "distractor_id": "identifier-support-01-negative",
+      "memory": {
+        "en": "The support ticket SUP-4101A has status: awaiting a refund.",
+        "hi": "सपोर्ट टिकट SUP-4101A की स्थिति है: रिफंड का इंतज़ार।",
+        "roman": "Support ticket SUP-4101A ki status hai: refund ka intezar."
+      },
+      "query": {
+        "en": "What is the status of support ticket SUP-4101A?",
+        "hi": "सपोर्ट टिकट SUP-4101A की स्थिति क्या है?",
+        "roman": "Support ticket SUP-4101A ki status kya hai?"
+      },
+      "distractor": {
+        "en": "The support ticket SUP-4101B has status: closed.",
+        "hi": "सपोर्ट टिकट SUP-4101B की स्थिति है: बंद।",
+        "roman": "Support ticket SUP-4101B ki status hai: band."
+      }
+    },
+    {
+      "id": "identifier-support-02",
+      "category": "identifier",
+      "kind": "support",
+      "answer": {
+        "en": "assigned to engineering",
+        "hi": "इंजीनियरिंग टीम को सौंपा गया",
+        "roman": "engineering team ko saunpa gaya"
+      },
+      "gold_id": "identifier-support-02-gold",
+      "distractor_id": "identifier-support-02-negative",
+      "memory": {
+        "en": "The support ticket SUP-4102A has status: assigned to engineering.",
+        "hi": "सपोर्ट टिकट SUP-4102A की स्थिति है: इंजीनियरिंग टीम को सौंपा गया।",
+        "roman": "Support ticket SUP-4102A ki status hai: engineering team ko saunpa gaya."
+      },
+      "query": {
+        "en": "What is the status of support ticket SUP-4102A?",
+        "hi": "सपोर्ट टिकट SUP-4102A की स्थिति क्या है?",
+        "roman": "Support ticket SUP-4102A ki status kya hai?"
+      },
+      "distractor": {
+        "en": "The support ticket SUP-4102B has status: awaiting customer reply.",
+        "hi": "सपोर्ट टिकट SUP-4102B की स्थिति है: ग्राहक के जवाब का इंतज़ार।",
+        "roman": "Support ticket SUP-4102B ki status hai: customer ke jawab ka intezar."
+      }
+    },
+    {
+      "id": "identifier-support-03",
+      "category": "identifier",
+      "kind": "support",
+      "answer": {
+        "en": "resolved",
+        "hi": "हल हो गया",
+        "roman": "hal ho gaya"
+      },
+      "gold_id": "identifier-support-03-gold",
+      "distractor_id": "identifier-support-03-negative",
+      "memory": {
+        "en": "The support ticket SUP-4103A has status: resolved.",
+        "hi": "सपोर्ट टिकट SUP-4103A की स्थिति है: हल हो गया।",
+        "roman": "Support ticket SUP-4103A ki status hai: hal ho gaya."
+      },
+      "query": {
+        "en": "What is the status of support ticket SUP-4103A?",
+        "hi": "सपोर्ट टिकट SUP-4103A की स्थिति क्या है?",
+        "roman": "Support ticket SUP-4103A ki status kya hai?"
+      },
+      "distractor": {
+        "en": "The support ticket SUP-4103B has status: open.",
+        "hi": "सपोर्ट टिकट SUP-4103B की स्थिति है: खुला।",
+        "roman": "Support ticket SUP-4103B ki status hai: khula."
+      }
+    },
+    {
+      "id": "identifier-support-04",
+      "category": "identifier",
+      "kind": "support",
+      "answer": {
+        "en": "awaiting payment confirmation",
+        "hi": "भुगतान की पुष्टि का इंतज़ार",
+        "roman": "payment ki pushti ka intezar"
+      },
+      "gold_id": "identifier-support-04-gold",
+      "distractor_id": "identifier-support-04-negative",
+      "memory": {
+        "en": "The support ticket SUP-4104A has status: awaiting payment confirmation.",
+        "hi": "सपोर्ट टिकट SUP-4104A की स्थिति है: भुगतान की पुष्टि का इंतज़ार।",
+        "roman": "Support ticket SUP-4104A ki status hai: payment ki pushti ka intezar."
+      },
+      "query": {
+        "en": "What is the status of support ticket SUP-4104A?",
+        "hi": "सपोर्ट टिकट SUP-4104A की स्थिति क्या है?",
+        "roman": "Support ticket SUP-4104A ki status kya hai?"
+      },
+      "distractor": {
+        "en": "The support ticket SUP-4104B has status: cancelled.",
+        "hi": "सपोर्ट टिकट SUP-4104B की स्थिति है: रद्द।",
+        "roman": "Support ticket SUP-4104B ki status hai: radd."
+      }
+    },
+    {
+      "id": "identifier-support-05",
+      "category": "identifier",
+      "kind": "support",
+      "answer": {
+        "en": "under review",
+        "hi": "समीक्षा में",
+        "roman": "samikhsha mein"
+      },
+      "gold_id": "identifier-support-05-gold",
+      "distractor_id": "identifier-support-05-negative",
+      "memory": {
+        "en": "The support ticket SUP-4105A has status: under review.",
+        "hi": "सपोर्ट टिकट SUP-4105A की स्थिति है: समीक्षा में।",
+        "roman": "Support ticket SUP-4105A ki status hai: samikhsha mein."
+      },
+      "query": {
+        "en": "What is the status of support ticket SUP-4105A?",
+        "hi": "सपोर्ट टिकट SUP-4105A की स्थिति क्या है?",
+        "roman": "Support ticket SUP-4105A ki status kya hai?"
+      },
+      "distractor": {
+        "en": "The support ticket SUP-4105B has status: escalated.",
+        "hi": "सपोर्ट टिकट SUP-4105B की स्थिति है: वरिष्ठ टीम को भेजा गया।",
+        "roman": "Support ticket SUP-4105B ki status hai: senior team ko bheja gaya."
+      }
+    },
+    {
+      "id": "identifier-parcel-01",
+      "category": "identifier",
+      "kind": "parcel",
+      "answer": {
+        "en": "Pune",
+        "hi": "पुणे",
+        "roman": "Pune"
+      },
+      "gold_id": "identifier-parcel-01-gold",
+      "distractor_id": "identifier-parcel-01-negative",
+      "memory": {
+        "en": "Parcel PKG-4101A is being delivered to Pune.",
+        "hi": "पार्सल PKG-4101A को पुणे भेजा जा रहा है।",
+        "roman": "Parcel PKG-4101A ko Pune bheja ja raha hai."
+      },
+      "query": {
+        "en": "Which city is the parcel PKG-4101A going to?",
+        "hi": "पार्सल PKG-4101A कौन से शहर जा रहा है?",
+        "roman": "Parcel PKG-4101A kaun se shehar ja raha hai?"
+      },
+      "distractor": {
+        "en": "Parcel PKG-4101B is being delivered to Mumbai.",
+        "hi": "पार्सल PKG-4101B को मुंबई भेजा जा रहा है।",
+        "roman": "Parcel PKG-4101B ko Mumbai bheja ja raha hai."
+      }
+    },
+    {
+      "id": "identifier-parcel-02",
+      "category": "identifier",
+      "kind": "parcel",
+      "answer": {
+        "en": "Jaipur",
+        "hi": "जयपुर",
+        "roman": "Jaipur"
+      },
+      "gold_id": "identifier-parcel-02-gold",
+      "distractor_id": "identifier-parcel-02-negative",
+      "memory": {
+        "en": "Parcel PKG-4102A is being delivered to Jaipur.",
+        "hi": "पार्सल PKG-4102A को जयपुर भेजा जा रहा है।",
+        "roman": "Parcel PKG-4102A ko Jaipur bheja ja raha hai."
+      },
+      "query": {
+        "en": "Which city is the parcel PKG-4102A going to?",
+        "hi": "पार्सल PKG-4102A कौन से शहर जा रहा है?",
+        "roman": "Parcel PKG-4102A kaun se shehar ja raha hai?"
+      },
+      "distractor": {
+        "en": "Parcel PKG-4102B is being delivered to Jodhpur.",
+        "hi": "पार्सल PKG-4102B को जोधपुर भेजा जा रहा है।",
+        "roman": "Parcel PKG-4102B ko Jodhpur bheja ja raha hai."
+      }
+    },
+    {
+      "id": "identifier-parcel-03",
+      "category": "identifier",
+      "kind": "parcel",
+      "answer": {
+        "en": "Lucknow",
+        "hi": "लखनऊ",
+        "roman": "Lucknow"
+      },
+      "gold_id": "identifier-parcel-03-gold",
+      "distractor_id": "identifier-parcel-03-negative",
+      "memory": {
+        "en": "Parcel PKG-4103A is being delivered to Lucknow.",
+        "hi": "पार्सल PKG-4103A को लखनऊ भेजा जा रहा है।",
+        "roman": "Parcel PKG-4103A ko Lucknow bheja ja raha hai."
+      },
+      "query": {
+        "en": "Which city is the parcel PKG-4103A going to?",
+        "hi": "पार्सल PKG-4103A कौन से शहर जा रहा है?",
+        "roman": "Parcel PKG-4103A kaun se shehar ja raha hai?"
+      },
+      "distractor": {
+        "en": "Parcel PKG-4103B is being delivered to Kanpur.",
+        "hi": "पार्सल PKG-4103B को कानपुर भेजा जा रहा है।",
+        "roman": "Parcel PKG-4103B ko Kanpur bheja ja raha hai."
+      }
+    },
+    {
+      "id": "identifier-parcel-04",
+      "category": "identifier",
+      "kind": "parcel",
+      "answer": {
+        "en": "Chennai",
+        "hi": "चेन्नई",
+        "roman": "Chennai"
+      },
+      "gold_id": "identifier-parcel-04-gold",
+      "distractor_id": "identifier-parcel-04-negative",
+      "memory": {
+        "en": "Parcel PKG-4104A is being delivered to Chennai.",
+        "hi": "पार्सल PKG-4104A को चेन्नई भेजा जा रहा है।",
+        "roman": "Parcel PKG-4104A ko Chennai bheja ja raha hai."
+      },
+      "query": {
+        "en": "Which city is the parcel PKG-4104A going to?",
+        "hi": "पार्सल PKG-4104A कौन से शहर जा रहा है?",
+        "roman": "Parcel PKG-4104A kaun se shehar ja raha hai?"
+      },
+      "distractor": {
+        "en": "Parcel PKG-4104B is being delivered to Bengaluru.",
+        "hi": "पार्सल PKG-4104B को बेंगलुरु भेजा जा रहा है।",
+        "roman": "Parcel PKG-4104B ko Bengaluru bheja ja raha hai."
+      }
+    },
+    {
+      "id": "identifier-parcel-05",
+      "category": "identifier",
+      "kind": "parcel",
+      "answer": {
+        "en": "Patna",
+        "hi": "पटना",
+        "roman": "Patna"
+      },
+      "gold_id": "identifier-parcel-05-gold",
+      "distractor_id": "identifier-parcel-05-negative",
+      "memory": {
+        "en": "Parcel PKG-4105A is being delivered to Patna.",
+        "hi": "पार्सल PKG-4105A को पटना भेजा जा रहा है।",
+        "roman": "Parcel PKG-4105A ko Patna bheja ja raha hai."
+      },
+      "query": {
+        "en": "Which city is the parcel PKG-4105A going to?",
+        "hi": "पार्सल PKG-4105A कौन से शहर जा रहा है?",
+        "roman": "Parcel PKG-4105A kaun se shehar ja raha hai?"
+      },
+      "distractor": {
+        "en": "Parcel PKG-4105B is being delivered to Ranchi.",
+        "hi": "पार्सल PKG-4105B को रांची भेजा जा रहा है।",
+        "roman": "Parcel PKG-4105B ko Ranchi bheja ja raha hai."
+      }
+    },
+    {
+      "id": "identifier-room-01",
+      "category": "identifier",
+      "kind": "room",
+      "answer": {
+        "en": "Room 201",
+        "hi": "कमरा 201",
+        "roman": "kamra 201"
+      },
+      "gold_id": "identifier-room-01-gold",
+      "distractor_id": "identifier-room-01-negative",
+      "memory": {
+        "en": "Meeting reservation MTG-4101A is for Room 201.",
+        "hi": "मीटिंग बुकिंग MTG-4101A के लिए कमरा 201 तय है।",
+        "roman": "Meeting booking MTG-4101A ke liye kamra 201 tay hai."
+      },
+      "query": {
+        "en": "Which room is reserved for meeting MTG-4101A?",
+        "hi": "मीटिंग MTG-4101A के लिए कौन सा कमरा बुक है?",
+        "roman": "Meeting MTG-4101A ke liye kaunsa kamra book hai?"
+      },
+      "distractor": {
+        "en": "Meeting reservation MTG-4101B is for Room 202.",
+        "hi": "मीटिंग बुकिंग MTG-4101B के लिए कमरा 202 तय है।",
+        "roman": "Meeting booking MTG-4101B ke liye kamra 202 tay hai."
+      }
+    },
+    {
+      "id": "identifier-room-02",
+      "category": "identifier",
+      "kind": "room",
+      "answer": {
+        "en": "Room 314",
+        "hi": "कमरा 314",
+        "roman": "kamra 314"
+      },
+      "gold_id": "identifier-room-02-gold",
+      "distractor_id": "identifier-room-02-negative",
+      "memory": {
+        "en": "Meeting reservation MTG-4102A is for Room 314.",
+        "hi": "मीटिंग बुकिंग MTG-4102A के लिए कमरा 314 तय है।",
+        "roman": "Meeting booking MTG-4102A ke liye kamra 314 tay hai."
+      },
+      "query": {
+        "en": "Which room is reserved for meeting MTG-4102A?",
+        "hi": "मीटिंग MTG-4102A के लिए कौन सा कमरा बुक है?",
+        "roman": "Meeting MTG-4102A ke liye kaunsa kamra book hai?"
+      },
+      "distractor": {
+        "en": "Meeting reservation MTG-4102B is for Room 315.",
+        "hi": "मीटिंग बुकिंग MTG-4102B के लिए कमरा 315 तय है।",
+        "roman": "Meeting booking MTG-4102B ke liye kamra 315 tay hai."
+      }
+    },
+    {
+      "id": "identifier-room-03",
+      "category": "identifier",
+      "kind": "room",
+      "answer": {
+        "en": "Room 105",
+        "hi": "कमरा 105",
+        "roman": "kamra 105"
+      },
+      "gold_id": "identifier-room-03-gold",
+      "distractor_id": "identifier-room-03-negative",
+      "memory": {
+        "en": "Meeting reservation MTG-4103A is for Room 105.",
+        "hi": "मीटिंग बुकिंग MTG-4103A के लिए कमरा 105 तय है।",
+        "roman": "Meeting booking MTG-4103A ke liye kamra 105 tay hai."
+      },
+      "query": {
+        "en": "Which room is reserved for meeting MTG-4103A?",
+        "hi": "मीटिंग MTG-4103A के लिए कौन सा कमरा बुक है?",
+        "roman": "Meeting MTG-4103A ke liye kaunsa kamra book hai?"
+      },
+      "distractor": {
+        "en": "Meeting reservation MTG-4103B is for Room 106.",
+        "hi": "मीटिंग बुकिंग MTG-4103B के लिए कमरा 106 तय है।",
+        "roman": "Meeting booking MTG-4103B ke liye kamra 106 tay hai."
+      }
+    },
+    {
+      "id": "identifier-room-04",
+      "category": "identifier",
+      "kind": "room",
+      "answer": {
+        "en": "Room 408",
+        "hi": "कमरा 408",
+        "roman": "kamra 408"
+      },
+      "gold_id": "identifier-room-04-gold",
+      "distractor_id": "identifier-room-04-negative",
+      "memory": {
+        "en": "Meeting reservation MTG-4104A is for Room 408.",
+        "hi": "मीटिंग बुकिंग MTG-4104A के लिए कमरा 408 तय है।",
+        "roman": "Meeting booking MTG-4104A ke liye kamra 408 tay hai."
+      },
+      "query": {
+        "en": "Which room is reserved for meeting MTG-4104A?",
+        "hi": "मीटिंग MTG-4104A के लिए कौन सा कमरा बुक है?",
+        "roman": "Meeting MTG-4104A ke liye kaunsa kamra book hai?"
+      },
+      "distractor": {
+        "en": "Meeting reservation MTG-4104B is for Room 409.",
+        "hi": "मीटिंग बुकिंग MTG-4104B के लिए कमरा 409 तय है।",
+        "roman": "Meeting booking MTG-4104B ke liye kamra 409 tay hai."
+      }
+    },
+    {
+      "id": "identifier-room-05",
+      "category": "identifier",
+      "kind": "room",
+      "answer": {
+        "en": "Room 512",
+        "hi": "कमरा 512",
+        "roman": "kamra 512"
+      },
+      "gold_id": "identifier-room-05-gold",
+      "distractor_id": "identifier-room-05-negative",
+      "memory": {
+        "en": "Meeting reservation MTG-4105A is for Room 512.",
+        "hi": "मीटिंग बुकिंग MTG-4105A के लिए कमरा 512 तय है।",
+        "roman": "Meeting booking MTG-4105A ke liye kamra 512 tay hai."
+      },
+      "query": {
+        "en": "Which room is reserved for meeting MTG-4105A?",
+        "hi": "मीटिंग MTG-4105A के लिए कौन सा कमरा बुक है?",
+        "roman": "Meeting MTG-4105A ke liye kaunsa kamra book hai?"
+      },
+      "distractor": {
+        "en": "Meeting reservation MTG-4105B is for Room 513.",
+        "hi": "मीटिंग बुकिंग MTG-4105B के लिए कमरा 513 तय है।",
+        "roman": "Meeting booking MTG-4105B ke liye kamra 513 tay hai."
+      }
+    },
+    {
+      "id": "fact-library-01",
+      "category": "fact",
+      "kind": "library",
+      "answer": {
+        "en": "Central Library",
+        "hi": "केंद्रीय पुस्तकालय",
+        "roman": "Kendriya library"
+      },
+      "gold_id": "fact-library-01-gold",
+      "distractor_id": "fact-library-01-negative",
+      "memory": {
+        "en": "Ishaan's current library membership is at the Central Library.",
+        "hi": "ईशान की वर्तमान पुस्तकालय सदस्यता केंद्रीय पुस्तकालय में है।",
+        "roman": "Ishaan ki current library membership Kendriya library mein hai."
+      },
+      "query": {
+        "en": "Which library is Ishaan currently a member of?",
+        "hi": "ईशान अभी किस पुस्तकालय के सदस्य हैं?",
+        "roman": "Ishaan abhi kis library ke member hain?"
+      },
+      "distractor": {
+        "en": "Last year, Ishaan's library membership was at the North Library.",
+        "hi": "पिछले साल ईशान की पुस्तकालय सदस्यता उत्तर पुस्तकालय में थी।",
+        "roman": "Pichhle saal Ishaan ki library membership Uttar library mein thi."
+      }
+    },
+    {
+      "id": "fact-library-02",
+      "category": "fact",
+      "kind": "library",
+      "answer": {
+        "en": "East Library",
+        "hi": "पूर्व पुस्तकालय",
+        "roman": "Purv library"
+      },
+      "gold_id": "fact-library-02-gold",
+      "distractor_id": "fact-library-02-negative",
+      "memory": {
+        "en": "Priya's current library membership is at the East Library.",
+        "hi": "प्रिया की वर्तमान पुस्तकालय सदस्यता पूर्व पुस्तकालय में है।",
+        "roman": "Priya ki current library membership Purv library mein hai."
+      },
+      "query": {
+        "en": "Which library is Priya currently a member of?",
+        "hi": "प्रिया अभी किस पुस्तकालय के सदस्य हैं?",
+        "roman": "Priya abhi kis library ke member hain?"
+      },
+      "distractor": {
+        "en": "Last year, Priya's library membership was at the West Library.",
+        "hi": "पिछले साल प्रिया की पुस्तकालय सदस्यता पश्चिम पुस्तकालय में थी।",
+        "roman": "Pichhle saal Priya ki library membership Paschim library mein thi."
+      }
+    },
+    {
+      "id": "fact-library-03",
+      "category": "fact",
+      "kind": "library",
+      "answer": {
+        "en": "Science Library",
+        "hi": "विज्ञान पुस्तकालय",
+        "roman": "Vigyan library"
+      },
+      "gold_id": "fact-library-03-gold",
+      "distractor_id": "fact-library-03-negative",
+      "memory": {
+        "en": "Neha's current library membership is at the Science Library.",
+        "hi": "नेहा की वर्तमान पुस्तकालय सदस्यता विज्ञान पुस्तकालय में है।",
+        "roman": "Neha ki current library membership Vigyan library mein hai."
+      },
+      "query": {
+        "en": "Which library is Neha currently a member of?",
+        "hi": "नेहा अभी किस पुस्तकालय के सदस्य हैं?",
+        "roman": "Neha abhi kis library ke member hain?"
+      },
+      "distractor": {
+        "en": "Last year, Neha's library membership was at the Arts Library.",
+        "hi": "पिछले साल नेहा की पुस्तकालय सदस्यता कला पुस्तकालय में थी।",
+        "roman": "Pichhle saal Neha ki library membership Kala library mein thi."
+      }
+    },
+    {
+      "id": "fact-library-04",
+      "category": "fact",
+      "kind": "library",
+      "answer": {
+        "en": "Riverside Library",
+        "hi": "नदी किनारे का पुस्तकालय",
+        "roman": "nadi kinare ka library"
+      },
+      "gold_id": "fact-library-04-gold",
+      "distractor_id": "fact-library-04-negative",
+      "memory": {
+        "en": "Aditya's current library membership is at the Riverside Library.",
+        "hi": "आदित्य की वर्तमान पुस्तकालय सदस्यता नदी किनारे का पुस्तकालय में है।",
+        "roman": "Aditya ki current library membership nadi kinare ka library mein hai."
+      },
+      "query": {
+        "en": "Which library is Aditya currently a member of?",
+        "hi": "आदित्य अभी किस पुस्तकालय के सदस्य हैं?",
+        "roman": "Aditya abhi kis library ke member hain?"
+      },
+      "distractor": {
+        "en": "Last year, Aditya's library membership was at the Town Library.",
+        "hi": "पिछले साल आदित्य की पुस्तकालय सदस्यता नगर पुस्तकालय में थी।",
+        "roman": "Pichhle saal Aditya ki library membership Nagar library mein thi."
+      }
+    },
+    {
+      "id": "fact-library-05",
+      "category": "fact",
+      "kind": "library",
+      "answer": {
+        "en": "Engineering Library",
+        "hi": "इंजीनियरिंग पुस्तकालय",
+        "roman": "Engineering library"
+      },
+      "gold_id": "fact-library-05-gold",
+      "distractor_id": "fact-library-05-negative",
+      "memory": {
+        "en": "Meera's current library membership is at the Engineering Library.",
+        "hi": "मीरा की वर्तमान पुस्तकालय सदस्यता इंजीनियरिंग पुस्तकालय में है।",
+        "roman": "Meera ki current library membership Engineering library mein hai."
+      },
+      "query": {
+        "en": "Which library is Meera currently a member of?",
+        "hi": "मीरा अभी किस पुस्तकालय के सदस्य हैं?",
+        "roman": "Meera abhi kis library ke member hain?"
+      },
+      "distractor": {
+        "en": "Last year, Meera's library membership was at the Medical Library.",
+        "hi": "पिछले साल मीरा की पुस्तकालय सदस्यता चिकित्सा पुस्तकालय में थी।",
+        "roman": "Pichhle saal Meera ki library membership Chikitsa library mein thi."
+      }
+    },
+    {
+      "id": "fact-lab-01",
+      "category": "fact",
+      "kind": "lab",
+      "answer": {
+        "en": "Monday",
+        "hi": "सोमवार",
+        "roman": "Somvaar"
+      },
+      "gold_id": "fact-lab-01-gold",
+      "distractor_id": "fact-lab-01-negative",
+      "memory": {
+        "en": "Ishaan's electronics lab takes place every Monday.",
+        "hi": "ईशान की इलेक्ट्रॉनिक्स लैब हर सोमवार होती है।",
+        "roman": "Ishaan ki electronics lab har Somvaar hoti hai."
+      },
+      "query": {
+        "en": "On which day does Ishaan have the electronics lab?",
+        "hi": "ईशान की इलेक्ट्रॉनिक्स लैब किस दिन होती है?",
+        "roman": "Ishaan ki electronics lab kis din hoti hai?"
+      },
+      "distractor": {
+        "en": "Ishaan's physics lab takes place every Wednesday.",
+        "hi": "ईशान की भौतिकी लैब हर बुधवार होती है।",
+        "roman": "Ishaan ki physics lab har Budhvaar hoti hai."
+      }
+    },
+    {
+      "id": "fact-lab-02",
+      "category": "fact",
+      "kind": "lab",
+      "answer": {
+        "en": "Tuesday",
+        "hi": "मंगलवार",
+        "roman": "Mangalvaar"
+      },
+      "gold_id": "fact-lab-02-gold",
+      "distractor_id": "fact-lab-02-negative",
+      "memory": {
+        "en": "Priya's electronics lab takes place every Tuesday.",
+        "hi": "प्रिया की इलेक्ट्रॉनिक्स लैब हर मंगलवार होती है।",
+        "roman": "Priya ki electronics lab har Mangalvaar hoti hai."
+      },
+      "query": {
+        "en": "On which day does Priya have the electronics lab?",
+        "hi": "प्रिया की इलेक्ट्रॉनिक्स लैब किस दिन होती है?",
+        "roman": "Priya ki electronics lab kis din hoti hai?"
+      },
+      "distractor": {
+        "en": "Priya's physics lab takes place every Thursday.",
+        "hi": "प्रिया की भौतिकी लैब हर गुरुवार होती है।",
+        "roman": "Priya ki physics lab har Guruvaar hoti hai."
+      }
+    },
+    {
+      "id": "fact-lab-03",
+      "category": "fact",
+      "kind": "lab",
+      "answer": {
+        "en": "Friday",
+        "hi": "शुक्रवार",
+        "roman": "Shukravaar"
+      },
+      "gold_id": "fact-lab-03-gold",
+      "distractor_id": "fact-lab-03-negative",
+      "memory": {
+        "en": "Neha's electronics lab takes place every Friday.",
+        "hi": "नेहा की इलेक्ट्रॉनिक्स लैब हर शुक्रवार होती है।",
+        "roman": "Neha ki electronics lab har Shukravaar hoti hai."
+      },
+      "query": {
+        "en": "On which day does Neha have the electronics lab?",
+        "hi": "नेहा की इलेक्ट्रॉनिक्स लैब किस दिन होती है?",
+        "roman": "Neha ki electronics lab kis din hoti hai?"
+      },
+      "distractor": {
+        "en": "Neha's physics lab takes place every Monday.",
+        "hi": "नेहा की भौतिकी लैब हर सोमवार होती है।",
+        "roman": "Neha ki physics lab har Somvaar hoti hai."
+      }
+    },
+    {
+      "id": "fact-lab-04",
+      "category": "fact",
+      "kind": "lab",
+      "answer": {
+        "en": "Wednesday",
+        "hi": "बुधवार",
+        "roman": "Budhvaar"
+      },
+      "gold_id": "fact-lab-04-gold",
+      "distractor_id": "fact-lab-04-negative",
+      "memory": {
+        "en": "Aditya's electronics lab takes place every Wednesday.",
+        "hi": "आदित्य की इलेक्ट्रॉनिक्स लैब हर बुधवार होती है।",
+        "roman": "Aditya ki electronics lab har Budhvaar hoti hai."
+      },
+      "query": {
+        "en": "On which day does Aditya have the electronics lab?",
+        "hi": "आदित्य की इलेक्ट्रॉनिक्स लैब किस दिन होती है?",
+        "roman": "Aditya ki electronics lab kis din hoti hai?"
+      },
+      "distractor": {
+        "en": "Aditya's physics lab takes place every Friday.",
+        "hi": "आदित्य की भौतिकी लैब हर शुक्रवार होती है।",
+        "roman": "Aditya ki physics lab har Shukravaar hoti hai."
+      }
+    },
+    {
+      "id": "fact-lab-05",
+      "category": "fact",
+      "kind": "lab",
+      "answer": {
+        "en": "Thursday",
+        "hi": "गुरुवार",
+        "roman": "Guruvaar"
+      },
+      "gold_id": "fact-lab-05-gold",
+      "distractor_id": "fact-lab-05-negative",
+      "memory": {
+        "en": "Meera's electronics lab takes place every Thursday.",
+        "hi": "मीरा की इलेक्ट्रॉनिक्स लैब हर गुरुवार होती है।",
+        "roman": "Meera ki electronics lab har Guruvaar hoti hai."
+      },
+      "query": {
+        "en": "On which day does Meera have the electronics lab?",
+        "hi": "मीरा की इलेक्ट्रॉनिक्स लैब किस दिन होती है?",
+        "roman": "Meera ki electronics lab kis din hoti hai?"
+      },
+      "distractor": {
+        "en": "Meera's physics lab takes place every Tuesday.",
+        "hi": "मीरा की भौतिकी लैब हर मंगलवार होती है।",
+        "roman": "Meera ki physics lab har Mangalvaar hoti hai."
+      }
+    },
+    {
+      "id": "fact-deadline-01",
+      "category": "fact",
+      "kind": "deadline",
+      "answer": {
+        "en": "15 January",
+        "hi": "15 जनवरी",
+        "roman": "15 January"
+      },
+      "gold_id": "fact-deadline-01-gold",
+      "distractor_id": "fact-deadline-01-negative",
+      "memory": {
+        "en": "Ishaan must submit the robotics project report on 15 January.",
+        "hi": "ईशान को रोबोटिक्स प्रोजेक्ट की रिपोर्ट 15 जनवरी को जमा करनी है।",
+        "roman": "Ishaan ko robotics project ki report 15 January ko jama karni hai."
+      },
+      "query": {
+        "en": "When is Ishaan's robotics project report due?",
+        "hi": "ईशान की रोबोटिक्स प्रोजेक्ट रिपोर्ट कब जमा करनी है?",
+        "roman": "Ishaan ki robotics project report kab jama karni hai?"
+      },
+      "distractor": {
+        "en": "Ishaan must submit the physics assignment on 22 January.",
+        "hi": "ईशान को भौतिकी का असाइनमेंट 22 जनवरी को जमा करना है।",
+        "roman": "Ishaan ko physics ka assignment 22 January ko jama karna hai."
+      }
+    },
+    {
+      "id": "fact-deadline-02",
+      "category": "fact",
+      "kind": "deadline",
+      "answer": {
+        "en": "4 February",
+        "hi": "4 फ़रवरी",
+        "roman": "4 February"
+      },
+      "gold_id": "fact-deadline-02-gold",
+      "distractor_id": "fact-deadline-02-negative",
+      "memory": {
+        "en": "Priya must submit the robotics project report on 4 February.",
+        "hi": "प्रिया को रोबोटिक्स प्रोजेक्ट की रिपोर्ट 4 फ़रवरी को जमा करनी है।",
+        "roman": "Priya ko robotics project ki report 4 February ko jama karni hai."
+      },
+      "query": {
+        "en": "When is Priya's robotics project report due?",
+        "hi": "प्रिया की रोबोटिक्स प्रोजेक्ट रिपोर्ट कब जमा करनी है?",
+        "roman": "Priya ki robotics project report kab jama karni hai?"
+      },
+      "distractor": {
+        "en": "Priya must submit the physics assignment on 11 February.",
+        "hi": "प्रिया को भौतिकी का असाइनमेंट 11 फ़रवरी को जमा करना है।",
+        "roman": "Priya ko physics ka assignment 11 February ko jama karna hai."
+      }
+    },
+    {
+      "id": "fact-deadline-03",
+      "category": "fact",
+      "kind": "deadline",
+      "answer": {
+        "en": "12 March",
+        "hi": "12 मार्च",
+        "roman": "12 March"
+      },
+      "gold_id": "fact-deadline-03-gold",
+      "distractor_id": "fact-deadline-03-negative",
+      "memory": {
+        "en": "Neha must submit the robotics project report on 12 March.",
+        "hi": "नेहा को रोबोटिक्स प्रोजेक्ट की रिपोर्ट 12 मार्च को जमा करनी है।",
+        "roman": "Neha ko robotics project ki report 12 March ko jama karni hai."
+      },
+      "query": {
+        "en": "When is Neha's robotics project report due?",
+        "hi": "नेहा की रोबोटिक्स प्रोजेक्ट रिपोर्ट कब जमा करनी है?",
+        "roman": "Neha ki robotics project report kab jama karni hai?"
+      },
+      "distractor": {
+        "en": "Neha must submit the physics assignment on 20 March.",
+        "hi": "नेहा को भौतिकी का असाइनमेंट 20 मार्च को जमा करना है।",
+        "roman": "Neha ko physics ka assignment 20 March ko jama karna hai."
+      }
+    },
+    {
+      "id": "fact-deadline-04",
+      "category": "fact",
+      "kind": "deadline",
+      "answer": {
+        "en": "8 April",
+        "hi": "8 अप्रैल",
+        "roman": "8 April"
+      },
+      "gold_id": "fact-deadline-04-gold",
+      "distractor_id": "fact-deadline-04-negative",
+      "memory": {
+        "en": "Aditya must submit the robotics project report on 8 April.",
+        "hi": "आदित्य को रोबोटिक्स प्रोजेक्ट की रिपोर्ट 8 अप्रैल को जमा करनी है।",
+        "roman": "Aditya ko robotics project ki report 8 April ko jama karni hai."
+      },
+      "query": {
+        "en": "When is Aditya's robotics project report due?",
+        "hi": "आदित्य की रोबोटिक्स प्रोजेक्ट रिपोर्ट कब जमा करनी है?",
+        "roman": "Aditya ki robotics project report kab jama karni hai?"
+      },
+      "distractor": {
+        "en": "Aditya must submit the physics assignment on 18 April.",
+        "hi": "आदित्य को भौतिकी का असाइनमेंट 18 अप्रैल को जमा करना है।",
+        "roman": "Aditya ko physics ka assignment 18 April ko jama karna hai."
+      }
+    },
+    {
+      "id": "fact-deadline-05",
+      "category": "fact",
+      "kind": "deadline",
+      "answer": {
+        "en": "3 May",
+        "hi": "3 मई",
+        "roman": "3 May"
+      },
+      "gold_id": "fact-deadline-05-gold",
+      "distractor_id": "fact-deadline-05-negative",
+      "memory": {
+        "en": "Meera must submit the robotics project report on 3 May.",
+        "hi": "मीरा को रोबोटिक्स प्रोजेक्ट की रिपोर्ट 3 मई को जमा करनी है।",
+        "roman": "Meera ko robotics project ki report 3 May ko jama karni hai."
+      },
+      "query": {
+        "en": "When is Meera's robotics project report due?",
+        "hi": "मीरा की रोबोटिक्स प्रोजेक्ट रिपोर्ट कब जमा करनी है?",
+        "roman": "Meera ki robotics project report kab jama karni hai?"
+      },
+      "distractor": {
+        "en": "Meera must submit the physics assignment on 10 May.",
+        "hi": "मीरा को भौतिकी का असाइनमेंट 10 मई को जमा करना है।",
+        "roman": "Meera ko physics ka assignment 10 May ko jama karna hai."
+      }
+    },
+    {
+      "id": "fact-pet-01",
+      "category": "fact",
+      "kind": "pet",
+      "answer": {
+        "en": "Bruno",
+        "hi": "ब्रूनो",
+        "roman": "Bruno"
+      },
+      "gold_id": "fact-pet-01-gold",
+      "distractor_id": "fact-pet-01-negative",
+      "memory": {
+        "en": "Ishaan's pet dog is named Bruno.",
+        "hi": "ईशान के पालतू कुत्ते का नाम ब्रूनो है।",
+        "roman": "Ishaan ke paltu kutte ka naam Bruno hai."
+      },
+      "query": {
+        "en": "What is the name of Ishaan's dog?",
+        "hi": "ईशान के कुत्ते का नाम क्या है?",
+        "roman": "Ishaan ke kutte ka naam kya hai?"
+      },
+      "distractor": {
+        "en": "Ishaan's pet cat is named Milo.",
+        "hi": "ईशान की पालतू बिल्ली का नाम माइलो है।",
+        "roman": "Ishaan ki paltu billi ka naam Milo hai."
+      }
+    },
+    {
+      "id": "fact-pet-02",
+      "category": "fact",
+      "kind": "pet",
+      "answer": {
+        "en": "Moti",
+        "hi": "मोती",
+        "roman": "Moti"
+      },
+      "gold_id": "fact-pet-02-gold",
+      "distractor_id": "fact-pet-02-negative",
+      "memory": {
+        "en": "Priya's pet dog is named Moti.",
+        "hi": "प्रिया के पालतू कुत्ते का नाम मोती है।",
+        "roman": "Priya ke paltu kutte ka naam Moti hai."
+      },
+      "query": {
+        "en": "What is the name of Priya's dog?",
+        "hi": "प्रिया के कुत्ते का नाम क्या है?",
+        "roman": "Priya ke kutte ka naam kya hai?"
+      },
+      "distractor": {
+        "en": "Priya's pet cat is named Chiku.",
+        "hi": "प्रिया की पालतू बिल्ली का नाम चीकू है।",
+        "roman": "Priya ki paltu billi ka naam Chiku hai."
+      }
+    },
+    {
+      "id": "fact-pet-03",
+      "category": "fact",
+      "kind": "pet",
+      "answer": {
+        "en": "Snowy",
+        "hi": "स्नोई",
+        "roman": "Snowy"
+      },
+      "gold_id": "fact-pet-03-gold",
+      "distractor_id": "fact-pet-03-negative",
+      "memory": {
+        "en": "Neha's pet dog is named Snowy.",
+        "hi": "नेहा के पालतू कुत्ते का नाम स्नोई है।",
+        "roman": "Neha ke paltu kutte ka naam Snowy hai."
+      },
+      "query": {
+        "en": "What is the name of Neha's dog?",
+        "hi": "नेहा के कुत्ते का नाम क्या है?",
+        "roman": "Neha ke kutte ka naam kya hai?"
+      },
+      "distractor": {
+        "en": "Neha's pet cat is named Golu.",
+        "hi": "नेहा की पालतू बिल्ली का नाम गोलू है।",
+        "roman": "Neha ki paltu billi ka naam Golu hai."
+      }
+    },
+    {
+      "id": "fact-pet-04",
+      "category": "fact",
+      "kind": "pet",
+      "answer": {
+        "en": "Sheru",
+        "hi": "शेरू",
+        "roman": "Sheru"
+      },
+      "gold_id": "fact-pet-04-gold",
+      "distractor_id": "fact-pet-04-negative",
+      "memory": {
+        "en": "Aditya's pet dog is named Sheru.",
+        "hi": "आदित्य के पालतू कुत्ते का नाम शेरू है।",
+        "roman": "Aditya ke paltu kutte ka naam Sheru hai."
+      },
+      "query": {
+        "en": "What is the name of Aditya's dog?",
+        "hi": "आदित्य के कुत्ते का नाम क्या है?",
+        "roman": "Aditya ke kutte ka naam kya hai?"
+      },
+      "distractor": {
+        "en": "Aditya's pet cat is named Biscuit.",
+        "hi": "आदित्य की पालतू बिल्ली का नाम बिस्कुट है।",
+        "roman": "Aditya ki paltu billi ka naam Biscuit hai."
+      }
+    },
+    {
+      "id": "fact-pet-05",
+      "category": "fact",
+      "kind": "pet",
+      "answer": {
+        "en": "Kesar",
+        "hi": "केसर",
+        "roman": "Kesar"
+      },
+      "gold_id": "fact-pet-05-gold",
+      "distractor_id": "fact-pet-05-negative",
+      "memory": {
+        "en": "Meera's pet dog is named Kesar.",
+        "hi": "मीरा के पालतू कुत्ते का नाम केसर है।",
+        "roman": "Meera ke paltu kutte ka naam Kesar hai."
+      },
+      "query": {
+        "en": "What is the name of Meera's dog?",
+        "hi": "मीरा के कुत्ते का नाम क्या है?",
+        "roman": "Meera ke kutte ka naam kya hai?"
+      },
+      "distractor": {
+        "en": "Meera's pet cat is named Misty.",
+        "hi": "मीरा की पालतू बिल्ली का नाम मिस्टी है।",
+        "roman": "Meera ki paltu billi ka naam Misty hai."
+      }
+    }
+  ]
+}
